@@ -1,0 +1,43 @@
+*{
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+body{
+    margin: 0;
+    float: left;
+}
+#lewy{
+    background-color: maroon;
+    color: white;
+    height: 600px;
+    width: 30%;
+    float: left;
+}
+#prawy{
+    background-color: maroon;
+    color: white;
+    height: 600px;
+    width: 70%;
+    overflow: auto;
+    float: left;
+}
+img{
+    padding: 10px;
+    border: 1px solid white;
+}
+#stopka{
+    background-color: dimgray;
+    color: white;
+    margin: 0;
+}
+#indigo{
+    background-color: indigo;
+}
+#steelblue{
+    background-color: steelblue;
+}
+#olive{
+    background-color: olive;
+}
+#p_prawy{
+    padding: 10px;
+}

@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style w JavaScript</title>
+    <link rel="stylesheet" href="styl6.css">
+</head>
+<body>
+    <section id="lewy">
+        <h1>Konfigurator stylu</h1>
+        <p>Podaj kolor tła</p>
+        <button id="indigo" onclick="kolorBg('Indigo')">Indigo</button>
+        <button id="steelblue" onclick="kolorBg('SteelBlue')">SteelBlue</button>
+        <button id="olive" onclick="kolorBg('Olive')">Olive</button>
+        <p>Podaj kolor czcionki</p>
+        <select name="Kolor_tekstu" id="Kolor_cicionki" onchange="kolorFont();">
+            <option value="White">White</option>
+            <option value="Tan">Tan</option>
+            <option value="Bisque">Bisque</option>
+            <option value="Plum">Plum</option>
+        </select>
+        <p>Podaj rozmiar czcionki w procentach, np. 200%</p>
+        <input type="number" value="100" id="rozmiar" onblur="rozmiarFont()">
+        <p>Czy rysunek ma mieć ramkę?</p>
+        <input type="checkbox" id="ramka" onchange="ramka()" checked>Rysuj ramkę</input>
+        <p>Jaki jest typ punktora listy?</p>
+        <input type="radio" name="punktor" onchange="punktor('disc')" checked >dysk <br>
+        <input type="radio" name="punktor" onchange="punktor('square')">kwadrat <br>
+        <input type="radio" name="punktor" onchange="punktor('circle')">okrąg
+    </section>
+    <section id="prawy">
+        <img src="gibraltar.jpg" alt="półwysep Gibraltar" id="obraz">
+        <ul id="lista">
+            <li>element 1</li>
+            <li>element 2</li>
+            <li>element 3</li>
+        </ul>
+        <p id="p">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
+            labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco
+            laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in
+             voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non
+              proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+        </p>
+    </section>
+    <section id="stopka">
+        <p>Autor: Danylo Sheremet</p>
+    </section>
+    <script src="main.js"></script>
+</body>
+</html>
